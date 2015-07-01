@@ -1,5 +1,3 @@
-# Setup
-
 ## Requirements
 
 To create an InSite app you will need a server to host static files and access to an instance of [Local Ground](https://github.com/LocalGround/localground/) where you can load the data you want to include in your tour. 
