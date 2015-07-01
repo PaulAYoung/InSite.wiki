@@ -1,5 +1,3 @@
-# Configuration
-
 InSite is customized through configuration files that are located in the www/config folder. The files are commented to inform you on what various options do, but some of the most important ones will be gone over here. 
 
 ## config.js
