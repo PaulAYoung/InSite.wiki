@@ -9,7 +9,7 @@ InSite also makes heavy use of the [Local Ground](https://github.com/LocalGround
 This documentation is a work in progress. 
 
 * Getting started
-    * Setup
-    * Config files
-    * Using Local Ground
+    * [Setup](https://github.com/PaulAYoung/InSite/wiki/Setup)
+    * [Configuration](https://github.com/PaulAYoung/InSite/wiki/Configuration)
+    * [Using Local Ground with InSite](https://github.com/PaulAYoung/InSite/wiki/localground)
 
