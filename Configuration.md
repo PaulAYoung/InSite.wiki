@@ -20,3 +20,15 @@ This file is used to set the name and description of your site, tell it where to
 * startFilter: filter that is applied when the app is first loaded. 
  
 ## config.css
+
+This file allows you to customize some colors of UI elements. Look at the comments to see what the various settins will change. 
+
+## Setting custom tag styles
+You can customize the look of markers for sites with a particular tag. To do this, the tag must be listed in the tagStyles option in config.js. This will cause InSite to apply a class with the tags name to map markers with that tag. So, if you add "art" to tagStyles, all markers for sites marked art will have an "art" class added to them. 
+
+You must also create a corresponding css rule in config.css to tell InSite how to style that tag. To set the fill color for art markers you have the following section in your config.css file. 
+
+    .insite-map-marker.art
+    {
+        fill: #9495E8;
+    }
