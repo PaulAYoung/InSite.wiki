@@ -10,6 +10,6 @@ This documentation is a work in progress.
 
 * Getting started
     * Setup
-    * Using Local Ground
-    * Configuring the Look
     * Config files
+    * Using Local Ground
+
