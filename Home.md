@@ -13,3 +13,4 @@ This documentation is a work in progress.
     * [Configuration](https://github.com/PaulAYoung/InSite/wiki/Configuration)
     * [Using Local Ground with InSite](https://github.com/PaulAYoung/InSite/wiki/localground)
 
+If you want to make more serious changes to the functionality of InSite, please check out the [developer's guide](https://github.com/PaulAYoung/InSite/wiki/Developers-Guide)
