@@ -9,8 +9,8 @@ InSite also makes heavy use of the [Local Ground](https://github.com/LocalGround
 This documentation is a work in progress. 
 
 * Getting started
-    * [Setup](https://github.com/PaulAYoung/InSite/wiki/Setup)
-    * [Configuration](https://github.com/PaulAYoung/InSite/wiki/Configuration)
-    * [Using Local Ground with InSite](https://github.com/PaulAYoung/InSite/wiki/localground)
+    * [[Setup|Setup]]
+    * [[Configuration|Configuration]]
+    * [[Using Local Ground with InSite|Using Local Ground with InSite]]
 
-If you want to make more serious changes to the functionality of InSite, please check out the [developer's guide](https://github.com/PaulAYoung/InSite/wiki/Developers-Guide)
+If you want to make more serious changes to the functionality of InSite, please check out the [[developer's guide|Developers-Guide]]
