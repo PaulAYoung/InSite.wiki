@@ -16,6 +16,8 @@ There are several scripts defined to take care of common tasks. They should be r
 * `npm start` - serves the www/ folder to http://localhost:8080/
 * `npm test` - runs some tests of code. Test coverage is not great currently. 
 
+If you're curious what these are doing behind the scenes, these scripts are defined in the package.json file. build and watch both run gulp commands that are defined in gulpfile.js.
+
 # Changing things
 
 Code for InSite is contained in the src folder. 
