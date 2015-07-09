@@ -10,11 +10,11 @@ This will install all requirements locally.
 
 # Scripts
 
-There are several scripts defined to take care of common tasks:
-* npm build - builds the project into the www/ directory
-* npm run-script watch - builds the project to www/ and sets a watch so that the project will automatically be rebuilt when changes are made. 
-* npm start - serves the www/ folder to http://localhost:8080/
-* npm test - runs some tests of code. Test coverage is not great currently. 
+There are several scripts defined to take care of common tasks. They should be run in the terminal from the root directory of the project. 
+* `npm build` - builds the project into the www/ directory
+* `npm run watch` - builds the project to www/ and sets a watch so that the project will automatically be rebuilt when changes are made. 
+* `npm start` - serves the www/ folder to http://localhost:8080/
+* `npm test` - runs some tests of code. Test coverage is not great currently. 
 
 # Changing things
 
